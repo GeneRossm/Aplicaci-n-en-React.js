@@ -24,7 +24,7 @@ Este proyecto es una aplicación web full-stack de estilo cyberpunk diseñada pa
 
 ---
 
-## 📸 Vista Previa del Sistema (Capturas de la Aplicación)
+## 📸 Vista Previa del Sistema 
 
 ### 1. Control de Acceso (Login)
 Interfaz de autenticación para el ingreso seguro de usuarios registrados en la base de datos de MariaDB.
