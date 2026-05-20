@@ -1,70 +1,46 @@
-# Getting Started with Create React App
+# Fastech - Sistema de Gestión de Inventario y Ventas 🚀
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Este proyecto es una aplicación web full-stack de estilo cyberpunk diseñada para la gestión automatizada de inventario de productos tecnológicos y simulación de pasarela de pagos seguros.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🛠️ Tecnologías Utilizadas
 
-### `npm start`
+* **Frontend:** React (JavaScript, HTML5, CSS3 con efectos Neon/Cyberpunk).
+* **Backend:** Node.js con Express.
+* **Base de Datos:** MariaDB / MySQL.
+* **Control de Versiones:** Git y GitHub.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📋 Características del Sistema
 
-### `npm test`
+* **Control de Acceso (Login):** Autenticación de usuarios interactiva conectada a la base de datos.
+* **Dashboard de Estadísticas:** Visualización en tiempo real del total de modelos, stock general y valor monetario del inventario.
+* **Gestión de Inventario (CRUD):** * Registro de nuevos artículos con validaciones completas.
+  * Eliminación interactiva de productos directamente desde la interfaz.
+* **Carrito de Compras:** Añadido dinámico, control de stock disponible por producto y cálculo automático de totales.
+* **Pasarela de Pago:** Simulación de facturación y procesamiento seguro de transferencias bancarias.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🚀 Instrucciones de Instalación y Uso
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 1. Requisitos Previos
+Tener instalado Node.js, npm y el servicio de MariaDB corriendo localmente.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 2. Configurar la Base de Datos
+Crea la base de datos e ingresa al prompt de MariaDB para crear las tablas necesarias:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```sql
+CREATE DATABASE fastech_db;
+USE fastech_db;
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+CREATE TABLE productos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    precio DECIMAL(10,2) NOT NULL,
+    stock INT NOT NULL,
+    descripcion TEXT,
+    url_imagen TEXT
+);
